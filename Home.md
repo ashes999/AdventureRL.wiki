@@ -39,11 +39,12 @@ Nation = goblins, tribe = red hand, stoneaxes
   - Each named character has a story (set of events) based on their current location and surroundings.
   - Doing this for each tribe and character gives us constant stories and a world that moves forward.
   
-eg. goblin king in his strong HQ may send reinforcements to a war front, or focus on research (find artifacts) or something
-eg. goblin general surrounded by enemies may be holding out the last front before dwarves swarm and kill them
-eg. goblin general on the front may have finally pinned down the dwarf king who attacked generations before
-eg. goblin usurper may start a revolution against the corrupt king and the coup works/fails
-eg. goblin is the fourth generation living under the rule of the Universal Dragon who torched and destroyed many towns and families he knows
+Examples:
+- eg. goblin king in his strong HQ may send reinforcements to a war front, or focus on research (find artifacts) or something
+- eg. goblin general surrounded by enemies may be holding out the last front before dwarves swarm and kill them
+- eg. goblin general on the front may have finally pinned down the dwarf king who attacked generations before
+- eg. goblin usurper may start a revolution against the corrupt king and the coup works/fails
+- eg. goblin is the fourth generation living under the rule of the Universal Dragon who torched and destroyed many towns and families he knows
 
 # BRAINSTORM/DUMP/NOTES
 - World-level events. Mist generators that spawn mist and monsters. A universal dragon that destroys tons of towns. A mage who raises an island out of the ocean. Earthquakes. Tsunamis. Nations fall and are reborn.
