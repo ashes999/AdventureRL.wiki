@@ -1,0 +1,22 @@
+**Cut anything that we can live without.** It doesn't have to be beautiful or an ideal architecture, just functional enough to play through everything.
+
+- [ ] World generation: three species, regional map (sectioned in pieces), they all start somewhere. Show it.
+- [ ] Time passing: every year, races can act (inward or outward). Take over lands. War (named chars can die; land can get scorched). Tsunamis. Build a town. Raze an enemy town. Show it on the world map.
+- [ ] Every race has a leader. If a race has less than three named people, a named person is created. That person has a quest. When time passes, that quest can remain, succeed, or fail. They can die, or age and die, and leave heirs who are also named characters.
+- [ ] Time passing can create new named characters, with a quest. Named characters can move territories.
+- [ ] Play a new game and get a named character and their quest. 
+- [ ] Basic roguelike: empty town (to save), dungeon entrance, monsters, prize at the end. (If leader's focus is internal, find artifact in dungeon; if external, conquer boss in wilderness.) Wilderness around town. Connected wildernesses of the world map.
+- [ ] Roguelike: Classes, class-specific equipment, class-specific skills, weapon class levels.
+- [ ] Fog of war on world map (see changes as time progresses between characters), except wilderness tiles you've seen. Walk to any region with a town and you see the town forever on the world map. Provided you make it there alive.
+- [ ] Infrastructure: time passes on new character. World changes are applied incrementally (migrations), and keep a backup.
+- [ ] Better quests: you're surrounded (hold out + defeat leader), you're surrounding an enemy (finish them off), assassinate a leader without being seen, think more about this.
+- [ ] Influence: can build a town (100 wood, 10x10 area clear of wood in uninhabited region). When time passes, there'll be a new town/shop and dungeon there.
+- [ ] Influence: named characters can build forts (100 stone, 10x10 clear area). Gets populated with creatures of that race (eg. goblins), and a boss. 3-5 floors high. Gets a named character, who may attack etc.
+- [ ] Influence: killing the boss in a fort will leave a shell fort that's populated by wild beasts. It may become reoccupied by someone (or the original race) when time passes.
+- [ ] Influence: Leaders have an agression rating, and racism ratings for each race other than their own (eg. `{ agression = hate`, `races = humans 0.1, goblins 0.2 }`. Breaking forts or towns increases their agression to your race
+- [ ] A successful kingdom attack increases the defender's aggression to the attacker. Failure increases the attacker's aggression to the defender.
+- [ ] Smarter quest narratives. Eg. "these dwarves next door have been attacking us for 50 years" or "these goblins next door just don't seem to break, they're a thorn in my side."
+- [ ] Long-term: class XP (goes up the longer you're alive), spend class points to raise stats permanently from new characters on, starting equipment upgrades (2-3 levels)
+- [ ] Dungeons: key/locked-doors, bows, lava that burns, agility-based number of turns, swarm of enemies, enemies throw boulders that form permanent walls
+- [ ] Discoveries. Please. We need something you can do, that influences the world, but isn't directly tied to the story line at the time that you do it.
+- [ ] Unique culture, eg. masjid, ruqiya skill, something
