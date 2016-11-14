@@ -1,1 +1,2 @@
-- [[Brainstorm 1]]: races, forts, discoverables, etc.
+- [[Brainstorm 1]]: races, named characters, forts, discoverables, etc.
+- [[Brainstorm 2]]: one solid story at a time
